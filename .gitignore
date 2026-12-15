@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific data files
+data/raw/*
+data/processed/*
+
+# Keep the data directories in Git
+!data/raw/.gitkeep
+!data/processed/.gitkeep
