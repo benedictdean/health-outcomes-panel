@@ -1,0 +1,64 @@
+{
+  "project": "health-outcomes-panel",
+  "retrieved_at": "2026-12-16T06:10:20.463709+00:00",
+  "period": {
+    "start_year": 2000,
+    "end_year": 2025
+  },
+  "sources": {
+    "api": "World Bank Indicators API",
+    "documentation": "https://datahelpdesk.worldbank.org/knowledgebase/articles/898581",
+    "country_metadata_url": "https://api.worldbank.org/v2/country",
+    "indicator_data_url_template": "https://api.worldbank.org/v2/country/all/indicator/{indicator_code}"
+  },
+  "indicators": [
+    {
+      "code": "SH.DYN.MORT",
+      "name": "Mortality rate, under-5 (per 1,000 live births)",
+      "unit": "",
+      "source": "World Development Indicators"
+    },
+    {
+      "code": "SP.DYN.LE00.IN",
+      "name": "Life expectancy at birth, total (years)",
+      "unit": "",
+      "source": "World Development Indicators"
+    },
+    {
+      "code": "SH.XPD.CHEX.GD.ZS",
+      "name": "Current health expenditure (% of GDP)",
+      "unit": "",
+      "source": "World Development Indicators"
+    },
+    {
+      "code": "NY.GDP.PCAP.KD",
+      "name": "GDP per capita (constant 2015 US$)",
+      "unit": "",
+      "source": "World Development Indicators"
+    },
+    {
+      "code": "SH.IMM.MEAS",
+      "name": "Immunization, measles (% of children ages 12-23 months)",
+      "unit": "",
+      "source": "World Development Indicators"
+    },
+    {
+      "code": "SH.H2O.BASW.ZS",
+      "name": "People using at least basic drinking water services (% of population)",
+      "unit": "",
+      "source": "World Development Indicators"
+    },
+    {
+      "code": "SP.URB.TOTL.IN.ZS",
+      "name": "Urban population (% of total population)",
+      "unit": "",
+      "source": "World Development Indicators"
+    }
+  ],
+  "country_count": 217,
+  "long_record_count": 39494,
+  "panel_record_count": 5642,
+  "raw_directory": "data/raw/2026-12-16",
+  "license_note": "Check the applicable license and terms for each indicator and source. Do not assume all series have identical licensing terms.",
+  "attribution": "Source: World Bank, World Development Indicators (WDI). Retrieved through the World Bank API."
+}
