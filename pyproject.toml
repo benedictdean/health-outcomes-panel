@@ -9,6 +9,9 @@ requires-python = ">=3.12"
 dependencies = [
     "requests",
     "pandas",
+    "pyarrow",
+    "sqlalchemy",
+    "psycopg[binary]",
 ]
 
 [tool.setuptools.packages.find]
