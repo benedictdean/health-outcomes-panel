@@ -1,8 +1,11 @@
 
-.PHONY: test lint all
+.PHONY: data test lint all
+
+data:
+	python src/hop/ingest.py
 
 test:
-	python3 -m pytest
+	python -m pytest
 
 lint:
 	ruff check .

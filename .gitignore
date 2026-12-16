@@ -229,3 +229,8 @@ data/processed/*
 # Keep the data directories in Git
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+
+# Keep raw-data manifests in Git, but ignore downloaded JSON
+!data/raw/*/
+data/raw/*/*.json
+!data/raw/*/manifest.json
