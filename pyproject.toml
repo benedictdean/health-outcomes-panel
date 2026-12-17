@@ -12,6 +12,8 @@ dependencies = [
     "pyarrow",
     "sqlalchemy",
     "psycopg[binary]",
+    "matplotlib",
+    "seaborn",
 ]
 
 [tool.setuptools.packages.find]
