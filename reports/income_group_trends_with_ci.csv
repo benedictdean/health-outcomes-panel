@@ -1,0 +1,101 @@
+income_group,year,country_count,median_u5mr,ci_lower,ci_upper
+High income,2000,65,8.3,6.6,10.9
+High income,2001,65,8.0,6.4,10.3
+High income,2002,65,7.7,6.2,9.9
+High income,2003,65,8.1,6.1,9.7
+High income,2004,65,7.1,5.8,9.4
+High income,2005,65,6.9,5.6,9.1
+High income,2006,65,6.5,5.2,9.0
+High income,2007,65,6.4,4.9,8.9
+High income,2008,65,6.4,4.7,8.8
+High income,2009,65,6.2,4.6,8.3
+High income,2010,65,6.0,4.5,7.7
+High income,2011,65,5.6,4.3,7.2
+High income,2012,65,5.4,4.2,7.0
+High income,2013,65,5.2,4.1,6.9
+High income,2014,65,5.1,4.1,6.8
+High income,2015,65,5.0,4.1,6.8
+High income,2016,65,4.8,4.1,6.7
+High income,2017,65,4.5,4.0,6.6
+High income,2018,65,4.4,4.0,6.4
+High income,2019,65,4.4,3.9,6.1
+High income,2020,65,4.4,3.7,5.9
+High income,2021,65,4.4,3.7,5.8
+High income,2022,65,4.3,3.8,5.6
+High income,2023,65,4.6,3.8,5.5
+High income,2024,65,4.7,3.7,5.6
+Low income,2000,25,165.5,131.7,180.1
+Low income,2001,25,162.5,127.5,173.2
+Low income,2002,25,147.5,123.1,167.3
+Low income,2003,25,136.6,118.5,157.7
+Low income,2004,25,130.4,113.9,151.8
+Low income,2005,25,123.7,104.5,145.3
+Low income,2006,25,116.6,93.4,139.1
+Low income,2007,25,109.5,84.1,132.8
+Low income,2008,25,102.6,79.4,126.5
+Low income,2009,25,96.1,76.0,120.2
+Low income,2010,25,90.2,73.4,114.3
+Low income,2011,25,84.7,70.9,108.6
+Low income,2012,25,80.8,67.3,103.6
+Low income,2013,25,77.6,64.0,99.1
+Low income,2014,25,74.6,61.4,104.3
+Low income,2015,25,71.9,58.9,100.8
+Low income,2016,25,69.4,56.6,97.4
+Low income,2017,25,67.1,54.3,94.1
+Low income,2018,25,64.9,52.7,91.7
+Low income,2019,25,65.0,51.6,91.9
+Low income,2020,25,65.1,50.9,88.3
+Low income,2021,25,65.5,50.2,88.0
+Low income,2022,25,64.5,50.1,87.8
+Low income,2023,25,63.1,49.4,87.3
+Low income,2024,25,61.6,47.1,86.4
+Lower middle income,2000,47,91.8,78.2,102.9
+Lower middle income,2001,47,88.1,73.2,96.3
+Lower middle income,2002,47,84.6,69.6,94.0
+Lower middle income,2003,47,80.8,65.7,91.9
+Lower middle income,2004,47,76.1,60.7,90.7
+Lower middle income,2005,47,71.2,60.1,86.9
+Lower middle income,2006,47,66.8,59.3,80.8
+Lower middle income,2007,47,63.2,54.9,76.2
+Lower middle income,2008,47,61.3,52.4,76.6
+Lower middle income,2009,47,58.8,50.1,69.8
+Lower middle income,2010,47,57.7,47.9,66.5
+Lower middle income,2011,47,55.1,45.8,63.3
+Lower middle income,2012,47,52.6,43.7,60.3
+Lower middle income,2013,47,51.2,41.7,57.7
+Lower middle income,2014,47,50.0,39.7,56.3
+Lower middle income,2015,47,49.1,37.8,57.3
+Lower middle income,2016,47,47.9,36.0,52.0
+Lower middle income,2017,47,46.8,34.2,49.8
+Lower middle income,2018,47,45.2,32.6,48.5
+Lower middle income,2019,47,43.6,31.0,51.5
+Lower middle income,2020,47,42.1,29.6,44.8
+Lower middle income,2021,47,40.8,28.3,43.2
+Lower middle income,2022,47,39.5,27.1,41.9
+Lower middle income,2023,47,38.2,28.78000000000002,41.9
+Lower middle income,2024,47,36.9,28.062500000000036,39.5
+Upper middle income,2000,59,31.0,25.8,36.4
+Upper middle income,2001,59,29.1,25.0,34.1
+Upper middle income,2002,59,27.9,24.2,31.4
+Upper middle income,2003,59,26.9,22.9,29.0
+Upper middle income,2004,59,25.8,22.7,28.2
+Upper middle income,2005,59,23.6,21.6,26.5
+Upper middle income,2006,59,22.7,20.7,24.8
+Upper middle income,2007,59,21.7,20.1,23.6
+Upper middle income,2008,59,20.5,19.0,23.5
+Upper middle income,2009,59,20.0,18.9,22.8
+Upper middle income,2010,59,19.0,18.2,21.4
+Upper middle income,2011,59,18.4,17.8,20.7
+Upper middle income,2012,59,17.7,16.4,19.9
+Upper middle income,2013,59,17.0,16.1,19.1
+Upper middle income,2014,59,17.0,15.4,18.8
+Upper middle income,2015,59,16.5,14.7,18.7
+Upper middle income,2016,59,16.1,14.6,18.4
+Upper middle income,2017,59,15.7,14.4,18.1
+Upper middle income,2018,59,15.3,13.9,18.3
+Upper middle income,2019,59,14.9,13.4,18.4
+Upper middle income,2020,59,14.5,13.0,17.9
+Upper middle income,2021,59,14.1,12.6,17.4
+Upper middle income,2022,59,13.7,12.1,16.8
+Upper middle income,2023,59,13.6,11.7,16.9
+Upper middle income,2024,59,12.9,11.1,16.3
