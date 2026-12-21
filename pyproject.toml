@@ -27,3 +27,11 @@ pythonpath = ["src"]
 [tool.ruff]
 line-length = 88
 target-version = "py312"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "notebook>=7.7.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
